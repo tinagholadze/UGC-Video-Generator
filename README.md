@@ -57,7 +57,7 @@ The workflow then generates a complete UGC-style MP4 video using AI, returning a
 ##  Example Output
 
 Watch the demo video:
-👉 [UGC Video Example](https://tempfile.aiquickdraw.com/p/ae9d1909b26ece72d9464ee9ffdc1800_1760653790.mp4)
+👉 https://drive.google.com/file/d/1WwxljFGzGrsTkysjeeEUrAOqChs0G938/view?usp=sharing 
 
 
 ##  Setup Instructions
